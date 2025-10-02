@@ -1,0 +1,12 @@
+version: "3.0"
+services:
+  web:
+   image: web-app ## Image name also u are specifying
+   build: .  ##Image from web will be using the dockerfile (web-app will be built from the local hence it will use the dockerfile)
+   ports:
+     - "8000:5000" ## Host port to container port
+  redis:
+    image: redis   ##This will create another service or container (redis image will be pulled from the dockerhub repository) , here one image of web got created and another image of redis got created.
+  mysql:  ## creating image of mysql
+    image: mysql ## This is the image name of mysql (this image will be created for mysql)
+
